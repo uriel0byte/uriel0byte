@@ -1,24 +1,24 @@
 # Supawat H. (uriel0byte)
 
-ILS student graduating in March 2027, targeting a Junior Blue Team / SOC L1, junior IAM analyst role and IT support / service desk roles. 
+ILS student in Thailand, graduating in March 2027. I'm aiming for junior Blue Team / SOC L1, junior IAM analyst, and IT support / service desk roles.
 
-My degree is in Information and Library Science. The core skill is extracting actionable intelligence from large, unstructured datasets, which maps directly onto log triage, threat hunting, and OSINT. The domain changed. The methodology did not.
+My degree is in Information and Library Science. Its core skill is finding useful information in large, messy datasets, which is also what log triage, threat hunting and OSINT ask for.
 
-Currently working through the Centri Blue Team Junior Analyst pathway and two CyberWarFare Labs defender courses, alongside Entra and Sentinel lab. Next build: an Entra ID and Microsoft Sentinel identity security lab.
+Right now I'm working through the Centri Blue Team Junior Analyst pathway and two CyberWarFare Labs defender courses. Next build: an Entra ID and Microsoft Sentinel identity security lab.
 
 ---
 
 ## Focus Areas
 
 **Current Strength**
-- SOC Operations & Alert Triage (11 LetsDefend investigations)
-- Log Analysis & SIEM triage (LetsDefend SIEM and EDR)
+- SOC operations and alert triage (11 LetsDefend investigations)
+- Log analysis and SIEM triage (LetsDefend SIEM and EDR)
 
 **Actively Building**
-- Identity & Access Management (SC-900 certified, lab planned)
-- Network & Traffic Analysis (Wireshark, tcpdump, Suricata + Zeek + RITA lab planned)
-- DFIR (Digital Forensics & Incident Response)
-- Threat Intelligence & Threat Hunting
+- Identity and Access Management (SC-900 certified, lab planned)
+- Network and traffic analysis (Wireshark, tcpdump, Suricata + Zeek + RITA lab planned)
+- DFIR (Digital Forensics and Incident Response)
+- Threat intelligence and threat hunting
 - OSINT / SOCMINT (one case study so far, Trace Labs)
 
 ---
@@ -27,11 +27,11 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 
 | Category | Tools |
 |---|---|
-| Operating Systems | Linux (Ubuntu, Kali) · Windows 11 |
-| Network Analysis | Wireshark · Nmap |
-| SOC & Triage | Alert triage · IR reporting · LetsDefend (SIEM, EDR, email security) |
-| OSINT | Sherlock · Blackbird · WhatsMyName · OSINT Framework · Advanced dorking |
-| SIEM | LetsDefend SIEM · Splunk (fundamentals course) · Microsoft Sentinel (planned) |
+| Operating Systems | Linux (Ubuntu, Kali), Windows 11 |
+| Network Analysis | Wireshark, tcpdump, Nmap |
+| SOC and Triage | Alert triage, IR reporting, LetsDefend (SIEM, EDR, email security) |
+| OSINT | Sherlock, Blackbird, WhatsMyName, OSINT Framework, advanced dorking |
+| SIEM | LetsDefend SIEM, Splunk (fundamentals course), Microsoft Sentinel (planned) |
 | Identity | Microsoft Entra ID (lab planned) |
 | Scripting | Bash |
 
@@ -39,12 +39,12 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 
 ## Portfolio
 
-| Repository | What It Demonstrates |
+| Repository | What It Shows |
 |---|---|
-| [secure-cloud-ztna](https://github.com/uriel0byte/secure-cloud-ztna) | GCP Linux server hardened into a Zero Trust architecture: cryptographic auth, ICMP blackholing, Tailscale VPN pivot, automated backups, and a full internal audit with verified telemetry |
-| [Cybersecurity-Writeups](https://github.com/uriel0byte/Cybersecurity-Writeups) | 11 LetsDefend SOC alert investigations (brute force, phishing, malware, malicious macro) with MITRE ATT&CK mapping, plus IR reports, PCAP analysis, and CTF walkthroughs across CyberDefenders, TryHackMe, HackTheBox, and picoCTF |
-| [OSINT-Investigations](https://github.com/uriel0byte/OSINT-Investigations) | A sanitized SOCMINT case study (one report so far): digital footprint mapping, cross-platform correlation, physical-to-digital pivoting |
-| [HomeNetwork_Audit](https://github.com/uriel0byte/HomeNetwork_Audit) | Full home network security audit with hardening documentation |
+| [secure-cloud-ztna](https://github.com/uriel0byte/secure-cloud-ztna) | A GCP Linux server locked down with SSH keys, a default-deny firewall and Tailscale-only SSH, then audited against its own logs. The instance is cancelled; the reports remain. |
+| [Cybersecurity-Writeups](https://github.com/uriel0byte/Cybersecurity-Writeups) | 11 LetsDefend SOC alert investigations (brute force, phishing, malware, malicious macro) with MITRE ATT&CK mapping, plus IR reports, PCAP analysis, and CTF walkthroughs from CyberDefenders, TryHackMe, HackTheBox, and picoCTF |
+| [OSINT-Investigations](https://github.com/uriel0byte/OSINT-Investigations) | One sanitized SOCMINT case study: digital footprint mapping, cross-platform correlation, and pivoting from physical to digital information |
+| [HomeNetwork_Audit](https://github.com/uriel0byte/HomeNetwork_Audit) | Security audit of my home network, with hardening documentation |
 | [Window11-Migration](https://github.com/uriel0byte/Window11-Migration) | OS migration with security hardening and offline forensic recovery |
 | [Bash-Labs](https://github.com/uriel0byte/Bash-Labs) | Linux administration scripting exercises |
 
@@ -52,15 +52,15 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 
 ## Completed Projects
 
-- GCP Zero Trust Network Access (ZTNA) Deployment + Full Report
-- LetsDefend SOC Alert Investigations (11 reports)
-- Windows 11 Filesystem & Boot Configuration Recovery + IR Report
-- Home WiFi Security Audit and Hardening + Report
-- Sanitized People OSINT (SOCMINT) Investigation Report
-- Advent of Cyber 2025 (TryHackMe) + Full Documentation
-- Windows 11 Migration Project + Report
-- Server Performance Stats (Bash Script)
-- Dummy Systemd Service
+- GCP Zero Trust Network Access (ZTNA) deployment and full report
+- LetsDefend SOC alert investigations (11 reports)
+- Windows 11 filesystem and boot configuration recovery, with IR report
+- Home WiFi security audit and hardening, with report
+- Sanitized people OSINT (SOCMINT) investigation report
+- Advent of Cyber 2025 (TryHackMe) with full documentation
+- Windows 11 migration project and report
+- Server performance stats (Bash script)
+- Dummy systemd service
 - OverTheWire Bandit
 
 ---
@@ -68,9 +68,9 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 ## Certifications
 
 **In Progress**
-- Centri (formerly Security Blue Team) | Blue Team Junior Analyst [BTJA]
-- CyberWarFare Labs | Blue Team Fundamentals [BTF]
-- CyberWarFare Labs | Cyber Defense Analyst [CCDA]
+- Centri (formerly Security Blue Team): Blue Team Junior Analyst (BTJA)
+- CyberWarFare Labs: Blue Team Fundamentals (BTF)
+- CyberWarFare Labs: Cyber Defense Analyst (CCDA)
 
 **Planned**
 - CompTIA Network+
@@ -84,8 +84,7 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 - TCM Practical Security Fundamentals
 - Career Switch to Cybersecurity (LetsDefend)
 - Cybersecurity for Students Learning Path (LetsDefend)
-- Cybersecurity for General Professionals (Huawei & AIS Academy)
-- Advent of Cyber 2025 (TryHackMe)
+- Cybersecurity for General Professionals (Huawei and AIS Academy)
 - Ghost Track (BreachLab)
 - Intro to Splunk
 
@@ -106,4 +105,4 @@ Currently working through the Centri Blue Team Junior Analyst pathway and two Cy
 ## Contact
 
 **LinkedIn:** [Supawat H.](https://www.linkedin.com/in/supawat-h-145371392)  
-**YouTube:** [@urielbyte](https://www.youtube.com/@urielbyte): published technical walkthroughs demonstrating tool usage and methodology
+**YouTube:** [@urielbyte](https://www.youtube.com/@urielbyte), technical walkthroughs showing how I use the tools
